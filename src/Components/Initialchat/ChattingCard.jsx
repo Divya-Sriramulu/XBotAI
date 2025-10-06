@@ -1,8 +1,8 @@
 import { Box, Typography, Stack, IconButton } from "@mui/material";
 import ArrowUpwardIcon from "@mui/icons-material/ArrowUpward";
-import { styled } from "@mui/material/styles";
+// import { styled } from "@mui/material/styles";
 
-function ChattingCard({ heading, subtext, handleClick }) {
+export default function ChattingCard({ heading, subtext, handleClick }) {
   return (
     <Stack
       bgcolor={"primary.light"}
@@ -42,7 +42,7 @@ function ChattingCard({ heading, subtext, handleClick }) {
         sx={{
           opacity: 0,
           bgcolor: "primary.bglight",
-          transition: "opacity 400ms ease",
+          transition: "opacity 400ms ease"
         }}
       >
         <ArrowUpwardIcon fontSize="inherit" />
@@ -51,4 +51,3 @@ function ChattingCard({ heading, subtext, handleClick }) {
   );
 }
 
-export default ChattingCard;

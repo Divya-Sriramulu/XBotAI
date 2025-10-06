@@ -6,7 +6,7 @@ import { Link } from "react-router-dom";
 import AddCommentIcon from "@mui/icons-material/AddComment";
 import CloseIcon from "@mui/icons-material/Close";
 
-function Sidebar({ setChat, closeMenu }) {
+export default function Sidebar({ setChat, closeMenu }) {
   const { mode, setMode } = useContext(ThemeContext);
   const isMobile = useMediaQuery("(max-width:800px)");
 
@@ -74,6 +74,10 @@ function Sidebar({ setChat, closeMenu }) {
 
       <Box p={{ xs: 2, md: 3 }}>
         <Link to={"/history"}>
+        <Button onClick={handleMode}>
+  Toggle {mode === "light" ? "Dark" : "Light"} Mode
+</Button>
+
           <Button variant="contained" sx={{ width: 1 }} onClick={closeMenu}>
             Past Conversations
           </Button>
@@ -83,4 +87,3 @@ function Sidebar({ setChat, closeMenu }) {
   );
 }
 
-export default Sidebar;

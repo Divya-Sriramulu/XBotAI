@@ -5,12 +5,12 @@ import Navbar from "../../Components/Navbar/Navbar";
 import { ThemeContext } from "../../Theme/ThemeContext";
 import { useContext } from "react";
 import Initialchat from "../../Components/Initialchat/Initialchat";
-import Botquestans from "../../Botquestans/Botquestans.json";
-import ChattingCard from "../../Components/Initialchat/ChattingCard";
+import data from "../../aiData/sampleData.json";
+import ChattingCard from "../../Components/ChattingCard/ChattingCard";
 import ChatInput from "../../Components/ChatInput/ChatInput";
 import FeedbackModal from "../../Components/FeedbackModal/FeedbackModal";
 
-function Home() {
+export default function Home() {
   const [showModal, setShowModal] = useState(false);
   const listRef = useRef(null);
   const [chatId, setChatId] = useState(1);
@@ -21,7 +21,7 @@ function Home() {
 
   // GENERATING AI RESPONSE
    const generateResponse = (input) => {
-    const response = Botquestans.find(
+    const response = data.find(
       (item) => input.toLowerCase() == item.question.toLowerCase()
     );
     console.log("find response: " + response.response);
@@ -125,4 +125,3 @@ function Home() {
   );
 }
 
-export default Home;

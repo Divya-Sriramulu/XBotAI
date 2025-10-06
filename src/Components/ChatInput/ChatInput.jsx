@@ -4,12 +4,12 @@ import {
   Button,
   Stack,
   Snackbar,
-  useMediaQuery,
+  
 } from "@mui/material";
 import { useEffect, useState, useRef } from "react";
 import { Link } from "react-router-dom";
 
-function ChatInput({
+export default function ChatInput({
   generateResponse,
   setScroll,
   chat,
@@ -83,7 +83,7 @@ function ChatInput({
           <Button
             variant="outlined"
             onClick={handleSave}
-            disabled={!chat.length > 0}
+            disabled={chat.length === 0}
             sx={{
               fontSize: { xs: 12, md: 16 },
               "@media (max-width:767px)": {
@@ -113,4 +113,3 @@ function ChatInput({
   );
 }
 
-export default ChatInput;

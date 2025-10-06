@@ -2,7 +2,7 @@ import { Box, Typography, Stack, Grid } from "@mui/material";
 import icon from "../../assets/bot.png";
 import ChattingCard from "./ChattingCard";
 
-function Initialchat({ generateResponse }) {
+export default function Initialchat({ generateResponse }) {
   const initialData = [
     {
       heading: "Hi, what is the weather",
@@ -50,4 +50,3 @@ function Initialchat({ generateResponse }) {
   );
 }
 
-export default Initialchat;

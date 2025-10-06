@@ -11,7 +11,7 @@ import FeedbackIcon from "@mui/icons-material/Feedback";
 import CloseIcon from "@mui/icons-material/Close";
 import { useState } from "react";
 
-function FeedbackModal({ open, handleClose, chatId, updateChat }) {
+export default function FeedbackModal({ open, handleClose, chatId, updateChat }) {
   const [input, setInput] = useState("");
 
   const style = {
@@ -98,4 +98,3 @@ function FeedbackModal({ open, handleClose, chatId, updateChat }) {
   );
 }
 
-export default FeedbackModal;

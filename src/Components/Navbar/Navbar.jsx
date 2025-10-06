@@ -6,7 +6,7 @@ import Brightness7Icon from "@mui/icons-material/Brightness7";
 import { ThemeContext } from "../../Theme/ThemeContext";
 import { useContext } from "react";
 
-function Navbar() {
+export default function Navbar() {
   const { handleMobileMenu } = useOutletContext();
   const isMobile = useMediaQuery("(max-width:800px)");
   const { setMode, mode } = useContext(ThemeContext);
@@ -53,4 +53,3 @@ function Navbar() {
   );
 }
 
-export default Navbar;

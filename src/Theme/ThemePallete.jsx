@@ -1,6 +1,6 @@
 import { BorderColor } from "@mui/icons-material";
 
-const getThemePallete = (mode) => ({
+export const getThemePallete = (mode) => ({
   palette: {
     mode,
     ...(mode === "light"
@@ -92,5 +92,3 @@ const getThemePallete = (mode) => ({
     },
   },
 });
-
-export { getThemePallete };
