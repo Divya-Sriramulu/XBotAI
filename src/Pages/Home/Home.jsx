@@ -19,18 +19,17 @@ export default function Home() {
   const { chat, setChat } = useOutletContext();
   const { mode } = useContext(ThemeContext);
 
-  // GENERATING AI RESPONSE
    const generateResponse = (input) => {
     const response = data.find(
       (item) => input.toLowerCase() == item.question.toLowerCase()
     );
-    console.log("find response: " + response.response);
+    // console.log("find response: " + response.response);
 
     let answer = "Sorry, Did not understand your query!";
 
     if (response != undefined) {
       answer = response.response;
-      console.log("answer of quest" + answer);
+      // console.log("answer of quest" + answer);
     }
 
     setChat((prev) => [
